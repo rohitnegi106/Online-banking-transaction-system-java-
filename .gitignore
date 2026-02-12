@@ -1,0 +1,22 @@
+# Compiled Java files
+*.class
+
+# Transaction log file (optional - you can remove this if you want to track logs)
+transaction_log.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JDBC Driver (large file - you may want to exclude it)
+# Uncomment the line below if you don't want to commit the JAR file
+# *.jar
+
